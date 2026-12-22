@@ -1,0 +1,10 @@
+{
+  "id": "./", "start_url": "./", "scope": "./",
+  "name": "검은사막 요리·연금 계산기", "short_name": "요리 계산기", "lang": "ko",
+  "display": "standalone", "background_color": "#17443b", "theme_color": "#17443b",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
